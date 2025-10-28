@@ -1,0 +1,20 @@
+# Compiled files
+/target/
+**/*.rs.bk
+
+# Backup files
+*.swp
+*.swo
+*.bak
+
+# Cargo package files
+Cargo.lock
+!Cargo.lock    # keep this if you're building an app (not a lib)
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
